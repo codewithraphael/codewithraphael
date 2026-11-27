@@ -38,4 +38,4 @@ hugging-face transformers
 
 ### `~ $ contact`
 
-<a href="https://github.com/codewithraphael">GitHub</a> · <a href="https://x.com/codewithraphael">X</a>
+<a href="https://github.com/codewithraphael">GitHub</a> · <a href="https://x.com/codewithraphael">X</a> · <a href="https://threads.com/codewithraphael">Threads</a>
