@@ -20,20 +20,62 @@ raphael - i like statistics, neural networks, human-cognition & building intelli
 ### `~ $ cat stack.txt`
 
 ```text
-python
-sql
-javascript
-django
-fastapi
-docker
-aws
-streamlit
-jupyter notebook
-scikit-learn
-pytorch
-keras
-tensorflow
-hugging-face transformers
+Languages
+  python
+  sql
+  javascript
+  typescript
+  html5
+  css3
+  sass
+  dart
+
+Frontend
+  react
+  redux
+  tailwindcss
+  shadcn ui
+  bootstrap
+  framer motion
+
+Backend
+  django
+  fastapi
+  streamlit
+  node.js
+  express.js
+
+Databases
+  mongodb
+  postgresql
+  firebase
+
+Mobile
+  flutter
+  react native
+
+Machine Learning & AI
+  scikit-learn
+  pytorch
+  keras
+  tensorflow
+  hugging-face transformers
+
+APIs & Integrations
+  openai
+  langchain
+
+Cloud & DevOps
+  aws
+  docker
+  google cloud
+  vercel
+
+Developer Tools
+  jupyter notebook
+  git
+  github
+  npm
 ```
 
 ### `~ $ contact`
