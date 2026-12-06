@@ -29,7 +29,9 @@ Languages
   css3
   sass
   dart
+```
 
+```text
 Frontend
   react
   redux
@@ -37,40 +39,54 @@ Frontend
   shadcn ui
   bootstrap
   framer motion
+```
 
+```text
 Backend
   django
   fastapi
   streamlit
   node.js
   express.js
+```
 
+```text
 Databases
   mongodb
   postgresql
   firebase
+```
 
+```text
 Mobile
   flutter
   react native
+```
 
+```text
 Machine Learning & AI
   scikit-learn
   pytorch
   keras
   tensorflow
   hugging-face transformers
+```
 
+```text
 APIs & Integrations
   openai
   langchain
+```
 
+```text
 Cloud & DevOps
   aws
   docker
   google cloud
   vercel
+```
 
+```text
 Developer Tools
   jupyter notebook
   git
